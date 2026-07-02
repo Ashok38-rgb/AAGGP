@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGGEP - Smart Calling & Data Entry Outsourcing Solutions</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #2563eb;
+            --accent: #38bdf8;
+            --text: #334155;
+            --light: #f8fafc;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            color: var(--text);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1.5rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: white;
+        }
+        .logo span {
+            color: var(--accent);
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+            color: white;
+            padding: 5rem 1rem;
+            text-align: center;
+        }
+        .hero-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            background-color: var(--secondary);
+            color: white;
+            padding: 0.75rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+        .section-title {
+            text-align: center;
+            margin: 4rem 0 2rem;
+            font-size: 2rem;
+            color: var(--primary);
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background-color: var(--secondary);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+        .services-grid {
+            max-width: 1100px;
+            margin: 0 auto 4rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 0 1rem;
+        }
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.06);
+            border-top: 4px solid var(--secondary);
+            transition: transform 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .service-card h3 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+            font-size: 1.4rem;
+        }
+        .service-card ul {
+            list-style-type: none;
+        }
+        .service-card li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        .service-card li::before {
+            content: "✓";
+            color: var(--secondary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .contact-section {
+            background-color: #ede9fe;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+        }
+        .form-group {
+            margin-bottom: 1.25rem;
+            text-align: left;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        .form-btn {
+            width: 100%;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.75rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .form-btn:hover {
+            background-color: #1e293b;
+        }
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">AGGEP<span>.</span></div>
+            <a href="#contact" class="btn" style="padding: 0.5rem 1.2rem; font-size: 0.9rem;">Get a Quote</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Stop Wasting In-House Time. Outsource to AGGEP.</h1>
+            <p>We eliminate cold-calling fatigue and clean up your data queue. Your team gets 100% filtered, verified leads and seamless database entries while we handle the busywork.</p>
+            <a href="#contact" class="btn">Optimize Your Operations Now</a>
+        </div>
+    </section>
+
+    <h2 class="section-title">Our Specialized Services</h2>
+    <div class="services-grid">
+        
+        <div class="service-card">
+            <h3>Sales Filter Calling</h3>
+            <p style="margin-bottom: 1rem; color: #64748b;">Stop letting your team manually dial dead numbers.</p>
+            <ul>
+                <li>We filter out up to 60% of dead ends</li>
+                <li>Eliminate Ring-No-Response (RNR) issues</li>
+                <li>Weed out unreachable & wrong numbers</li>
+                <li>Deliver ready-to-convert filtered lead reports</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <h3>Collection Filter Calling</h3>
+            <p style="margin-bottom: 1rem; color: #64748b;">Recover payments without exhausting collection staff resources.</p>
+            <ul>
+                <li>Pre-screening massive debt account sheets</li>
+                <li>Validating active vs inactive contacts</li>
+                <li>Optimized time-saving caller databases</li>
+                <li>Higher recovery connection ratios</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <h3>Operational & Micro Calling</h3>
+            <p style="margin-bottom: 1rem; color: #64748b;">Handling high-volume micro-tasks for any industry sector.</p>
+            <ul>
+                <li>Product delivery check calls</li>
+                <li>Due-date alert voice reminders</li>
+                <li>Order confirmation call logging</li>
+                <li>Logistics NDR & RTO confirmation processing</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <h3>Universal Data Entry</h3>
+            <p style="margin-bottom: 1rem; color: #64748b;">Flawless processing for complex administrative workflows.</p>
+            <ul>
+                <li>Tally bookkeeping & basic accounting data</li>
+                <li>GST formatting & accurate documentation</li>
+                <li>ITR filing & corporate TDS data sorting</li>
+                <li>Any custom backend data management need</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <h3>Verification & Auditing</h3>
+            <p style="margin-bottom: 1rem; color: #64748b;">Keep your compliance metrics up to industry standard.</p>
+            <ul>
+                <li>Corporate identity document verification</li>
+                <li>HR background confirmation screenings</li>
+                <li>Invoice cross-checking & discrepancy audits</li>
+                <li>Employment history timeline verification</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title" style="margin-top: 0;">Let's Talk Efficiency</h2>
+        <p style="margin-bottom: 2rem;">Tell us what you need outsourced, and get an operational quote within 24 hours.</p>
+        <div class="form-container">
+            <form action="https://formspree.io" method="POST" onsubmit="alert('Thank you! AGGEP will contact you shortly.'); return false;">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Company Email</label>
+                    <input type="email" required placeholder="john@company.com">
+                </div>
+                <div class="form-group">
+                    <label>Required Service</label>
+                    <select required>
+                        <option value="">-- Choose Option --</option>
+                        <option>Filtered Calling (Sales/Collections)</option>
+                        <option>Operational Micro-Calling</option>
+                        <option>Data Entry & Tally/GST</option>
